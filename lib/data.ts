@@ -71,6 +71,7 @@ export const projects: Project[] = [
     color: "#14223a",
     accent: "#8fb8ff",
     visual: "health",
+    link: "https://www.behance.net/gallery/258836565/Hakeemna-360-Digital-Healthcare-Platform-Website",
   },
   {
     title: "Numuu",
@@ -82,6 +83,7 @@ export const projects: Project[] = [
     color: "#2b1d12",
     accent: "#ffb26b",
     visual: "growth",
+    link: "https://www.behance.net/gallery/259209193/Grow-Job-Platform-for-the-Arab-World-(UIUX-Design)",
   },
   {
     title: "Nab'at Al-Mashreq",
@@ -93,6 +95,7 @@ export const projects: Project[] = [
     color: "#231633",
     accent: "#c9a8ff",
     visual: "corporate",
+    link: "https://www.behance.net/gallery/258838131/Mashriqna-IT-Solutions-Company-Website-UI-Design",
   },
   {
     title: "Dr. Osama Al-Dahamsheh",
@@ -104,6 +107,7 @@ export const projects: Project[] = [
     color: "#2e1418",
     accent: "#ff8f9b",
     visual: "clinic",
+    link: "https://www.behance.net/gallery/258837029/Spine-Surgeon-Website-UI-Design",
   },
 ];
 
