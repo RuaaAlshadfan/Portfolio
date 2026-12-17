@@ -9,7 +9,7 @@ export const profile = {
   email: "ruaaalshadfan@gmail.com",
   resume: "/Ruaa_Alshadfan_Resume.pdf",
   socials: [
-    { label: "LinkedIn", href: "https://linkedin.com/in/rua-a-alshadfan-b98767271" },
+    { label: "LinkedIn", href: "https://linkedin.com/in/ruaa-alshadfan" },
     { label: "Behance", href: "https://behance.net/ruaaalshadfan3" },
     { label: "GitHub", href: "https://github.com/ruaaalshaadfan" },
   ],
@@ -111,7 +111,7 @@ export const experience = [
     role: "Freelance UI/UX & Visual Designer",
     company: "Independent Projects",
     location: "Amman, Jordan",
-    period: "Nov 2026 — Present",
+    period: "Nov 2026 — Dec 2026",
     current: true,
     points: [
       "Redesigned the homepage UI for VetPro, establishing a modern visual hierarchy, cleaner layout structure and improved usability.",
