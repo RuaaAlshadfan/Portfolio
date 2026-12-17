@@ -59,6 +59,7 @@ export const projects: Project[] = [
     color: "#1b2a24",
     accent: "#7ee2b8",
     visual: "vet",
+    link: "https://www.behance.net/gallery/258837233/VetPro",
   },
   {
     title: "Hakeemna 360",
