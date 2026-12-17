@@ -52,12 +52,12 @@ export default function Experience() {
 
                 <div className="flex flex-wrap items-center gap-3 font-mono text-xs uppercase tracking-[0.2em] text-mute">
                   <span>{job.period}</span>
-                  {job.current && (
+                  {/*{job.current && (
                     <span className="flex items-center gap-1.5 rounded-full bg-emerald-400/10 px-2.5 py-1 text-emerald-300">
                       <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-emerald-400" />
                       Now
                     </span>
-                  )}
+                  )} */}
                 </div>
                 <h3 className="mt-4 text-3xl font-medium leading-tight tracking-tight md:text-5xl">
                   <RevealWords text={job.role} />
